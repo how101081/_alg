@@ -1,17 +1,10 @@
-# 期末作業：11/15 之後平時作業繳交情形說明
+資工三 111310506 楊丞皓
+[期末](https://github.com/how101081/_alg/tree/main/homework/%E6%9C%9F%E6%9C%AB%E4%BD%9C%E6%A5%AD)
+[期末專案](https://github.com/how101081/_alg/tree/main/homework/hw14)
 
-課程：演算法 | 學生：楊丞皓 | 學號：06
-
-各週習題題目來源：[ccc115a/_alg Issue #2](https://github.com/ccc115a/_alg/issues/2)（本期末彙整入口）
-
-週次 | 習題內容 | 有上課且準時繳交 | 補交 | 附上請假證明 | 作業連結 | AI 使用說明
------|---------|------------------|------|--------------|----------|------------
-11 | 蒙地卡羅隨機法 | 是 | | | [HW11](../hw11/README.md) | 使用 AI 協助撰寫程式與 README
-12 | 解說本週上課的計算理論內容 | 是 | | | [HW12](../hw12/README.md) | 使用 AI 協助整理筆記
-13 | 用 AI 和 minilib，學習 Lean 數學證明 | 是 | | | [HW13](../hw13/README.md) | 使用 AI 協助閱讀與整理
-14 | 用 Lean 做一個專案（重做 Lambda Calculus） | 是 | | | [HW14](../hw14/README.md) | 使用 AI 協助撰寫程式與 README
-
-## 備註
-
-* 本期末作業彙整範圍為 11/15 之後之平時作業（第 11～14 週）。
-* 各週作業內容、程式碼與執行方式請見各連結內的 README。
+| 第幾週 | 習題內容 | 有上課且準時繳交 | 補交 | 附上請假證明 | 作業連結 |
+| :---: | :--- | :---: | :---: | :---: | :---: |
+| 11 | 蒙地卡羅隨機法 | 是 ![Present](https://img.shields.io/badge/-Present-brightgreen) | | | [Task 11](https://github.com/how101081/_alg/tree/main/homework/hw11) |
+| 12 | 解說計算理論內容 | 是 ![Present](https://img.shields.io/badge/-Present-brightgreen) | | | [Task 12](https://github.com/how101081/_alg/tree/main/homework/hw12) |
+| 13 | 用AI 和 minilib，學習 lean 數學證明 | 是 ![Present](https://img.shields.io/badge/-Present-brightgreen) | | | [Task 13](https://github.com/how101081/_alg/tree/main/homework/hw13) |
+| 14 | lean專案 | 是 ![Present](https://img.shields.io/badge/-Present-brightgreen) | | | [Task 14](https://github.com/how101081/_alg/tree/main/homework/hw14) |
